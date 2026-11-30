@@ -19,7 +19,6 @@ FraudLens helps people pause before clicking, replying, opening an attachment, o
 - [API reference](#api-reference)
 - [Deployment](#deployment)
 - [Privacy and security notes](#privacy-and-security-notes)
-- [Current limitations](#current-limitations)
 - [Development commands](#development-commands)
 
 ## What the project provides
@@ -266,19 +265,19 @@ For a self-managed Node.js host, install dependencies, run `npm run build`, and 
 - Public threat feeds may be unavailable, stale, or incomplete. A feed match is useful evidence, not a complete verdict.
 - The application is not a substitute for a bank's fraud team, official cybercrime reporting, law enforcement, antivirus software, or qualified legal advice.
 
-## Current limitations
+## Future enhancements
 
-The following are important distinctions between implemented functionality and planned or partially wired UI:
+Potential areas for extending the platform include:
 
-- The detection engine is rule-based; there is no trained ML model, LLM, or model-serving endpoint in the repository.
-- The QR payload API exists, but the QR image upload control on the Link & QR page is currently a placeholder and is not wired to the decoder/API.
-- The interface contains copy referring to Google Safe Browsing and VirusTotal, but the current scanner code uses the open-source feeds and inspection methods described above; those commercial APIs are not integrated.
-- Email analysis is content/rule based; it does not verify SPF, DKIM, or DMARC authentication.
-- PDF and generic-file checks are static heuristics, not full antivirus or sandbox analysis.
-- Call-forwarding checks are instructions for the user, not a live carrier integration.
-- Complaint drafts are generated locally by a template endpoint; the app does not submit reports to government or bank portals.
-- Laws, helplines, and scam examples are local content and require regular review to remain accurate.
-- No automated test suite or GitHub Actions CI workflow is present in the checked-in project tree.
+- Add a trained machine-learning classification pipeline and evaluate it against a labelled scam dataset.
+- Complete the QR image upload and decoding flow and connect it to the existing QR payload analysis endpoint.
+- Integrate additional reputation services such as Google Safe Browsing or VirusTotal, subject to API access and configuration.
+- Add email-authentication checks for SPF, DKIM, and DMARC.
+- Expand file analysis with isolated sandbox scanning and deeper document inspection.
+- Explore carrier integrations for call-forwarding status where supported and authorised.
+- Add guided integrations for submitting complaints to the relevant official portals, while keeping user consent and review in the flow.
+- Introduce automated tests and a GitHub Actions CI workflow.
+- Regularly review translated content, legal references, helpline details, and threat-feed sources.
 
 ## Development commands
 

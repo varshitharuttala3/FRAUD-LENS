@@ -2,6 +2,8 @@
 
 **A multilingual digital-safety and cyber-fraud awareness platform for everyday users in India.**
 
+<escape>**Live demo:** [https://fraudlens-eta.vercel.app/en](https://fraudlens-eta.vercel.app/en)</escape>
+
 FraudLens helps people pause before clicking, replying, opening an attachment, or making a payment. It combines lightweight scam-pattern checks with practical guidance on common digital frauds, Indian cybercrime reporting channels, helplines, and simplified legal-awareness material.
 
 > **Important:** FraudLens is an awareness and decision-support tool, not a certified antivirus, bank verification service, law-enforcement system, or legal adviser. A **Safe** result does not guarantee that a message, file, QR code, or website is harmless. When in doubt, verify through the organisation's official app, website, or phone number.
@@ -240,7 +242,7 @@ Successful scan responses include fields such as `verdict`, `score`, `riskScore`
 
 ### Deployment status in this repository
 
-The repository contains a standard Next.js application and the scripts needed to build and start it. The checked-in source does **not** include a Vercel project configuration, deployment workflow, or a verified production URL. Therefore, this README documents how to deploy the app; it does not claim that a production deployment is already live.
+The application is deployed and available at the [FraudLens live demo](https://fraudlens-eta.vercel.app/en). The repository also contains the standard Next.js scripts for local builds and self-managed hosting. Deployment configuration is managed through the connected Vercel project.
 
 ### Deploy with Vercel
 
